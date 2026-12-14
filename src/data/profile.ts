@@ -8,6 +8,7 @@ export const PRASAD_PROFILE = {
   location: "Pune, India",
   coords: "18.5204° N, 73.8567° E",
   experienceYears: "8+ Years",
+  avatar: `${basePath}/prasad-avatar.jpg`,
   contact: {
     phone: "+91 87888 23182",
     phoneHref: "tel:+918788823182",
