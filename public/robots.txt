@@ -22,5 +22,5 @@ Allow: /
 User-agent: GrokBot
 Allow: /
 
-Sitemap: https://mhaskeprasad44.github.io/prasadnewweb/sitemap.xml
 Sitemap: https://www.prasadmhaske.in/sitemap.xml
+Sitemap: https://mhaskeprasad44.github.io/prasadnewweb/sitemap.xml

@@ -9,8 +9,8 @@
 - Agentic AI & Web CRO: Grokbot Automation, Google Antigravity, React, Next.js, WordPress, Shopify, HTML, CSS (+32% LP CVR at PatSeer/IP8, +355% visitor-to-paid CVR in consulting).
 
 ## Key Links & Documents
-- [Full Machine-Readable Profile](https://mhaskeprasad44.github.io/prasadnewweb/llms-full.txt): Complete experience, metrics, skills, flagship builds, and certifications.
-- [Portfolio Website](https://mhaskeprasad44.github.io/prasadnewweb/): Interactive portfolio and capabilities overview.
-- [LinkedIn Profile](https://www.linkedin.com/in/prasad-mhaske-b58183302): Professional background and network.
-- [Personal Website](https://www.prasadmhaske.in): Primary domain.
-- Email: mhaskeprasad44@gmail.com | Phone: +91 87888 23182 | Location: Pune, India
+- [Full Machine-Readable Profile](https://www.prasadmhaske.in/llms-full.txt): Complete experience, metrics, skills, flagship builds, and certifications.
+- [Resume HTML Page](https://www.prasadmhaske.in/resume.html): Standalone responsive web resume.
+- [Portfolio Website](https://www.prasadmhaske.in/): Primary domain.
+- [GitHub Pages Mirror](https://mhaskeprasad44.github.io/prasadnewweb/): Static mirror on GitHub Pages.
+- Phone: +91 87888 23182 | WhatsApp: https://wa.me/918788823182 | Location: Pune, India

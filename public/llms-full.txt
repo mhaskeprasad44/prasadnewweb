@@ -6,11 +6,11 @@
 - Name: Prasad Mhaske
 - Role: Performance Marketer
 - Location: Pune, India
-- Email: mhaskeprasad44@gmail.com
 - Phone: +91 87888 23182
-- LinkedIn: https://www.linkedin.com/in/prasad-mhaske-b58183302
+- WhatsApp: https://wa.me/918788823182
 - Website: https://www.prasadmhaske.in
-- GitHub Pages Portfolio: https://mhaskeprasad44.github.io/prasadnewweb/
+- Resume HTML: https://www.prasadmhaske.in/resume.html
+- GitHub Pages Mirror: https://mhaskeprasad44.github.io/prasadnewweb/
 
 ## Headline Performance Metrics
 - Active Monthly Paid Media: ₹900K/month (₹500K/mo LinkedIn Ads + ₹400K/mo Google Ads)
