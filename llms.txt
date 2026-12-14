@@ -1,0 +1,16 @@
+# Prasad Mhaske: Performance Marketer
+
+> B2B Performance Marketer with 8+ years of experience across agency consulting (30+ clients) and in-house B2B SaaS, managing ₹900K/month in active paid media (₹500K/mo LinkedIn Ads + ₹400K/mo Google Ads) across US, UK, and global enterprise markets.
+
+## Core Focus
+- Paid Acquisition & ABM: LinkedIn Campaign Manager (TOFU-MOFU-BOFU, 1:1 / 1:few / 1:many ABM), Google Ads (₹200K/mo each for PatSeer and ip8.patseer.com), Meta Ads retargeting, Programmatic & Display.
+- Pipeline & Revenue Attribution: MQL-to-SQL Sales handoff, HubSpot, Salesforce & Zoho CRM sync, 6sense, Bombora, GA4, GTM, Looker Studio, PowerBI, strict UTM hygiene.
+- Technical SEO & AI Search (GEO/AEO): +200% organic traffic growth, Domain Authority 21 to 36, -91% page load time, AI citation & referral capture from ChatGPT, Perplexity & Claude.
+- Agentic AI & Web CRO: Grokbot Automation, Google Antigravity, React, Next.js, WordPress, Shopify, HTML, CSS (+32% LP CVR at PatSeer/IP8, +355% visitor-to-paid CVR in consulting).
+
+## Key Links & Documents
+- [Full Machine-Readable Profile](https://www.prasadmhaske.in/llms-full.txt): Complete experience, metrics, skills, flagship builds, and certifications.
+- [Resume HTML Page](https://www.prasadmhaske.in/resume.html): Standalone responsive web resume.
+- [Portfolio Website](https://www.prasadmhaske.in/): Primary domain.
+- [GitHub Pages Mirror](https://mhaskeprasad44.github.io/prasadnewweb/): Static mirror on GitHub Pages.
+- Phone: +91 87888 23182 | WhatsApp: https://wa.me/918788823182 | Location: Pune, India

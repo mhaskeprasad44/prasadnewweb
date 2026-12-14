@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GrokBot
+Allow: /
+
+Sitemap: https://www.prasadmhaske.in/sitemap.xml
+Sitemap: https://mhaskeprasad44.github.io/prasadnewweb/sitemap.xml

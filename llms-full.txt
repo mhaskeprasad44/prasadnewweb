@@ -1,0 +1,67 @@
+# Prasad Mhaske: Complete Performance Marketing & Growth Profile
+
+> B2B Performance Marketer based in Pune, India with 8+ years of experience across in-house B2B SaaS and agency consulting (30+ clients). Specializes in US, UK, and global enterprise paid demand generation, LinkedIn ABM, Google Ads, Technical SEO, GEO/AEO AI Search, CRM attribution (HubSpot, Salesforce, Zoho CRM), Grokbot Automation, Google Antigravity, and full-stack web CRO.
+
+## Contact Information
+- Name: Prasad Mhaske
+- Role: Performance Marketer
+- Location: Pune, India
+- Phone: +91 87888 23182
+- WhatsApp: https://wa.me/918788823182
+- Website: https://www.prasadmhaske.in
+- Resume HTML: https://www.prasadmhaske.in/resume.html
+- GitHub Pages Mirror: https://mhaskeprasad44.github.io/prasadnewweb/
+
+## Headline Performance Metrics
+- Active Monthly Paid Media: ₹900K/month (₹500K/mo LinkedIn Ads + ₹400K/mo Google Ads)
+- LinkedIn Ads Scaling: Scaled 10x from ₹50K/month in June 2025 to ₹500K/month combined (PatSeer ₹300K/mo + ip8.patseer.com ₹200K/mo)
+- Google Ads Allocation: ₹400K/month (₹200K/month each for PatSeer and ip8.patseer.com)
+- Qualified Inbound Leads (MQL-to-SQL): +56%
+- Paid Clicks Growth: +186% with -50%+ CPC reduction
+- Organic Website Traffic Growth: +200% (2024-2025), Domain Authority raised from 21 to 36
+- Technical Site Performance: -91% page load time reduction
+- Landing Page Conversion Rate Lift: +32%
+- Enterprise Webinars: 8 webinars, 2,000+ participants, ~140+ account conversions (~7% CVR)
+- Corporate LinkedIn Organic Growth: 19,000+ followers, +192% organic impressions
+- Agency Consulting CVR Lift: +355% visitor-to-paid conversion rate across 30+ clients
+
+## Core Skills & Martech Stack (6 Pillars)
+1. Paid Media & ABM: LinkedIn Ads (₹500K/mo), Google Ads (₹200K/mo each), Meta Ads Manager, TOFU-MOFU-BOFU, ABM (1:1, 1:few, 1:many), US/UK Enterprise Lead Gen (CFOs, Controllers, Finance & IP Leaders), Programmatic & Display (DSPs), MQL-to-SQL Sales Handoff, CRO & A/B Testing, CAC, CPL, CPA & ROAS optimization.
+2. SEO & AI Search (GEO/AEO): Technical SEO, On-Page, Off-Page, International & Local SEO, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), AI Citation & Referral Analysis (ChatGPT, Perplexity, Claude), SEMrush, Ahrefs, Moz, Google Search Console, Keyword Planner, Yoast SEO, Rank Math, Pingdom.
+3. Analytics, CRM & Intent: HubSpot CRM & Analytics, Salesforce CRM, Zoho CRM, 6sense, Bombora, Google Analytics 4 (GA4), Google Tag Manager (GTM), Looker Studio, PowerBI Analytics, Microsoft Clarity, UTM & Attribution Hygiene, Funnel Contribution Reports.
+4. Grokbot Automation & AI: Grokbot Automation, Google Antigravity, ChatGPT, Claude AI, Gemini, Perplexity, Sora, Prompt Engineering, AI Agentic Workflows, GravityWrite, QuillBot, Grammarly, Topic Research.
+5. Web Stack & Landing CRO: React, Next.js, WordPress, Shopify, Webflow, Framer, Wix, HTML, CSS, Custom PHP, Page Speed Optimization, UI/UX & Responsive Design, Server/DB/Security Troubleshooting (zero security breaches).
+6. Outbound, Email & Creative: Lemlist, Smartlead, Apollo, Mailchimp, Brevo, Zapier, Bulksmsplan, Lead Magnet & Nurture, Canva, VistaCreate, Figma, Adobe Photoshop, Illustrator, Premiere Pro, Notion, Jira, Microsoft Office.
+
+## Work Experience
+
+### PatSeer Technologies Pvt. Ltd. (Apr 2024 – Present | Pune, India)
+Roles: Senior Digital Marketing Specialist (Oct 2026 – Present) | Digital Marketing Executive (Apr 2024 – Sep 2026)
+- Managed ₹300K/month LinkedIn Ads and ₹200K/month Google Ads for PatSeer alongside Meta Ads retargeting, reducing CPC by 50%+ and increasing paid clicks by 186%.
+- Increased qualified inbound leads by 56% through integrated SEO, paid search/social, and email nurture, owning MQL qualification and HubSpot, Salesforce & Zoho CRM attribution sync with Sales.
+- Grew organic traffic by 200% (2024-2025), raised Domain Authority from 21 to 36, reduced backlink toxicity from High to Low, and cut page load time by 91%.
+- Executed 8 webinars with 2,000+ participants (~140+ account conversions, ~7% CVR) and scaled corporate LinkedIn to 19,000+ followers (+192% organic impressions).
+
+### Product Growth Spotlight: ip8.patseer.com (Jun 2025 – Present | Shared Funnel)
+- Executed the unified TOFU-MOFU-BOFU & ABM LinkedIn and Google Ads strategy across both PatSeer (₹300K/mo LI + ₹200K/mo GAds) and ip8.patseer.com (₹200K/mo LI + ₹200K/mo GAds).
+- Built the ip8.patseer.com WordPress website end-to-end (UI/UX, custom HTML/CSS, GTM/GA4, HubSpot sync, UTM hygiene), lifting landing-page conversion rate by 32%.
+- Owned SEO, AEO/GEO, and Grokbot Automation / Google Antigravity / ChatGPT / Claude content workflows, generating recurring discovery and referral traffic from ChatGPT, Perplexity, and Claude.
+
+### Page End Company (Oct 2018 – Mar 2024 | Pune, India)
+Role: Digital Marketing & Web Development Consultant (Contract)
+- Delivered full-lifecycle digital marketing and web engineering for 30+ clients across healthcare, real estate, dental, education, manufacturing, and e-commerce.
+- Rebuilt client acquisition funnels across SEO, paid ads, and social, achieving a 355% improvement in visitor-to-paid conversion rate.
+- Managed Google Ads and Meta Ads retargeting, +25% organic traffic, +20% keyword rankings, +14% SEO A/B testing ROI, and responsive websites/Shopify stores with zero security breaches.
+
+## Flagship Production Projects
+1. ip8.patseer.com (https://ip8.patseer.com): End-to-end B2B SaaS WordPress build, +32% LP CVR, GEO/AEO, ₹200K/mo LinkedIn Ads + ₹200K/mo Google Ads.
+2. HCPNest (https://hcpnest.com): US healthcare job portal with SEO-optimized listings and schema targeting US healthcare queries.
+3. Greytothegreen (https://greytothegreen.com): End-to-end Shopify e-commerce store, UI/UX, product graphics, and on-page SEO.
+4. Dr. Laxman Malkunje (https://puneoralsurgeon.com): Healthcare website with custom Patient Management System, operational dashboard, and local SEO.
+5. 72 Hrs Smile (https://72hrssmile.com): Multi-feature dental platform with Patient Management System, operational dashboard, and paid acquisition.
+
+## Education & Certifications
+- Postgraduate Program in Data Science, IIIT Bangalore (Jun 2022 – Jun 2023)
+- Bachelor of Engineering, Savitribai Phule Pune University (2019)
+- Certifications: Digital Marketing (Illinois Tech), HubSpot Marketing Hub Software, Google Ads Measurement Certification, Google Ads Display Certification, Canva Essentials, WordPress Web Development (Udemy), Facebook & Instagram Ads (Udemy), HTML & CSS Fundamentals (Udemy)
+- Languages: English, Hindi
