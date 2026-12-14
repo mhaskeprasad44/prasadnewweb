@@ -17,14 +17,14 @@ function PhoneSvg({ color = "#00bf5d" }: { color?: string }) {
   );
 }
 
-function WhatsAppSvg() {
+function WhatsAppSvg({ color = "#25D366" }: { color?: string }) {
   return (
     <svg
-      width={15}
-      height={15}
+      width={16}
+      height={16}
       className="c-ico"
       viewBox="0 0 24 24"
-      fill="#25D366"
+      fill={color}
       aria-hidden="true"
     >
       <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.438-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.328-1.766-.641-3.078-1.328-5.094-4.438-5.25-4.641-.156-.203-1.25-1.656-1.25-3.156 0-1.5.781-2.25 1.063-2.563.281-.313.609-.391.813-.391.203 0 .406.016.578.016.188 0 .438-.078.688.531.25.609.859 2.109.938 2.266.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.484.297.141.469.125.641-.078.172-.203.734-.859.938-1.156.203-.297.391-.25.656-.156.266.094 1.703.813 1.984.953.281.141.469.203.547.328.078.125.078.703-.172 1.406z" />
@@ -384,6 +384,28 @@ export function ResumeWebsite() {
           </div>
         </footer>
       </article>
+
+      {/* Floating Call & WhatsApp Action Buttons */}
+      <div className="no-print floating-actions" aria-label="Direct Contact Actions">
+        <a
+          href={PRASAD_PROFILE.contact.phoneHref}
+          className="float-btn float-btn--call"
+          aria-label={`Call ${PRASAD_PROFILE.contact.phone}`}
+        >
+          <PhoneSvg color="#0c0c0c" />
+          <span>Call</span>
+        </a>
+        <a
+          href={PRASAD_PROFILE.contact.whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="float-btn float-btn--wa"
+          aria-label={`WhatsApp ${PRASAD_PROFILE.contact.whatsapp}`}
+        >
+          <WhatsAppSvg color="#0c0c0c" />
+          <span>WhatsApp</span>
+        </a>
+      </div>
     </div>
   );
 }
