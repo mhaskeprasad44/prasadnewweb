@@ -4,6 +4,7 @@ const isGithubPages = process.env.GITHUB_PAGES === "true";
 
 const nextConfig: NextConfig = {
   output: "export",
+  trailingSlash: true,
   basePath: isGithubPages ? "/prasadnewweb" : "",
   assetPrefix: isGithubPages ? "/prasadnewweb/" : undefined,
   images: {
