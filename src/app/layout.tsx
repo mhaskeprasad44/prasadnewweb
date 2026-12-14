@@ -1,10 +1,18 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const metadata: Metadata = {
   title: "Prasad Mhaske: Performance Marketer | Paid Ads, ABM, SEO & GEO",
   description:
     "Performance Marketer with 8+ years across B2B SaaS and agency consulting. Scaled LinkedIn Ads (TOFU–MOFU–BOFU) to ₹500K/mo across PatSeer (₹300K/mo) and ip8.patseer.com (₹200K/mo), +56% qualified leads, +200% traffic.",
+  icons: {
+    icon: [
+      { url: `${basePath}/favicon.svg`, type: "image/svg+xml" },
+      { url: `${basePath}/favicon.ico`, sizes: "any" },
+    ],
+  },
 };
 
 export default function RootLayout({
