@@ -1040,6 +1040,9 @@ a {
   justify-content: center;
   gap: 6px;
 }
+.mr-highlight-box .mr-fact-stat {
+  font-size: clamp(30px, 3vw, 40px);
+}
 .mr-facts-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
